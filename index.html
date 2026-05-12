@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScooterGo — Прокат 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">Scooter<span>Go</span></div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#services">Тарифы</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="btn-login">Связаться</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Твой город — <br>твои правила</h1>
+                <p class="hero-text">Арендуй электросамокат за 30 секунд. Первые 5 минут — бесплатно!</p>
+                <div class="hero-btns">
+                    <button class="btn-main">Забронировать</button>
+                    <button class="btn-secondary">Узнать больше</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2>Почему мы?</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="icon">⚡</div>
+                        <h3>Быстро</h3>
+                        <p>Поиск ближайшего самоката через приложение за секунды.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">🔋</div>
+                        <h3>Заряжено</h3>
+                        <p>Всегда полный заряд и регулярное техобслуживание.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">💎</div>
+                        <h3>Выгодно</h3>
+                        <p>Никаких скрытых платежей, только честный тариф.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2>Наши тарифы</h2>
+                <div class="grid-3">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=400" alt="Лайт">
+                        <h3>Тариф "Лайт"</h3>
+                        <p>Для коротких поездок до метро.</p>
+                        <button class="btn-main">Выбрать</button>
+                    </div>
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1605152276897-4f618f831968?w=400" alt="Про">
+                        <h3>Тариф "Про"</h3>
+                        <p>Для прогулок на весь вечер.</p>
+                        <button class="btn-main">Выбрать</button>
+                    </div>
+                    <div class="service-card">
+                        <img src="https://avatars.mds.yandex.net/i?id=c1214fcd50ad70a0db9507869002a9b7a656d4d0-5858123-images-thumbs&n=13" alt="Семейный">
+                        <h3>Тариф "Семейный"</h3>
+                        <p>Аренда до 3-х самокатов.</p>
+                        <button class="btn-main">Выбрать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2>Отзывы</h2>
+                <div class="grid-3">
+                    <div class="card review">
+                        <p>"Лучший сервис в городе! Самокаты всегда чистые."</p>
+                        <h4>— Анна М.</h4>
+                    </div>
+                    <div class="card review">
+                        <p>"Очень удобное приложение и быстрый старт."</p>
+                        <h4>— Иван К.</h4>
+                    </div>
+                    <div class="card review">
+                        <p>"Катаемся всей семьей по выходным. Супер!"</p>
+                        <h4>— Мария С.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2>Оставить заявку</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ваше Имя" required>
+                    <input type="email" placeholder="Ваш Email" required>
+                    <div class="check">
+                        <input type="checkbox" id="c" required>
+                        <label for="c">Согласие на обработку данных</label>
+                    </div>
+                    <button type="submit" class="btn-main">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="logo">Scooter<span>Go</span></div>
+                <div class="footer-info">
+                    <p>Тел: 8 (800) 555-35-35</p>
+                    <p>Email: support@scootergo.ru</p>
+                </div>
+                <p>&copy; 2026. Разработала: [Мясоедова Анастасия]</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
